@@ -2,7 +2,7 @@
 
 Senior Director, AI Model & Agent Evaluation Platform at RBC. I build platforms for governing and evaluating AI. Before this role I led agentic AI platform engineering at [RBC Borealis](https://rbcborealis.com).
 
-Earlier I was a Senior Product Manager (Technical) at AWS on [AWS Identity](https://aws.amazon.com/identity/): sign-in security, MFA and passkeys for AWS IAM. I represented Amazon at the FIDO Alliance and contributed to the W3C WebAuthn Working Group. I teach product management and AI at [BrainStation](https://www.coursereport.com/blog/learn-from-a-real-product-manager-at-brainstation-khaled-zaky).
+Earlier I was a Senior Product Manager (Technical) at AWS on [AWS Identity](https://aws.amazon.com/identity/): sign-in security, MFA and passkeys for AWS IAM. I was Amazon's alternate on the FIDO Alliance board for about two years, a member of several of its working groups, and a contributor to the W3C WebAuthn Working Group. I teach product management and AI at [BrainStation](https://www.coursereport.com/blog/learn-from-a-real-product-manager-at-brainstation-khaled-zaky).
 
 I write up what I build and test at [khaledzaky.com](https://khaledzaky.com).
 
