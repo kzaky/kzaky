@@ -1,16 +1,16 @@
 # Khaled Zaky
 
-Senior Director, AI Model & Agent Evaluation Platform at [@rbc](https://github.com/rbc). I build platforms for governing and evaluating AI. Before this role I led agentic AI platform engineering at [@BorealisAI](https://github.com/BorealisAI).
+Senior Director, AI Model & Agent Evaluation Platform at [@rbc](https://github.com/rbc). I build platforms for governing and evaluating AI. Before this role I led agentic AI platform engineering at RBC's [@BorealisAI](https://github.com/BorealisAI).
 
 Earlier I was a Senior Product Manager (Technical) at [@aws](https://github.com/aws) on [AWS Identity](https://aws.amazon.com/identity/): sign-in security, MFA and passkeys for AWS IAM. I teach product management and AI at [BrainStation](https://www.coursereport.com/blog/learn-from-a-real-product-manager-at-brainstation-khaled-zaky).
 
 I write about governing and evaluating AI agents, and about agent identity, at [khaledzaky.com](https://khaledzaky.com). Several posts come with working code I built to test the idea.
 
-On the side, I maintain two Homebridge plugins that run in my own house.
+On the side, I maintain two [Homebridge](https://homebridge.io) plugins that run in my own house.
 
 ## Plugins I maintain
 
-Both are certified by Homebridge and live in the [@homebridge-plugins](https://github.com/homebridge-plugins) organization. I built and test them on my own thermostat and pool.
+Both are [certified by Homebridge](https://github.com/homebridge/plugins/wiki/Certified-by-Homebridge) and live in the [@homebridge-plugins](https://github.com/homebridge-plugins) organization. I built and test them on my own thermostat and pool.
 
 | Plugin | What it does | Status |
 |---|---|---|
