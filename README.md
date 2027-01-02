@@ -38,9 +38,9 @@ Each repo is the working code for something I wrote about.
 
 This work dates from my time at AWS, where I represented Amazon at the FIDO Alliance and W3C. I no longer hold those seats.
 
-- [@fido-alliance](https://github.com/fido-alliance): the board, and the Enterprise Deployment, Consumer Deployment and Government Deployment working groups. Editor of ["Replacing Password-Only Authentication with Passkeys in the Enterprise"](https://fidoalliance.org/white-paper-replacing-password-only-authentication-with-passkeys-in-the-enterprise/) (2023) and co-editor of ["FIDO Attestation: Enhancing Trust, Privacy, and Interoperability in Passwordless Authentication"](https://fidoalliance.org/fido-attestation-enhancing-trust-privacy-and-interoperability-in-passwordless-authentication/) (2024).
+- [@fido-alliance](https://github.com/fido-alliance): the board, and the Enterprise Deployment, Consumer Deployment and Government Deployment working groups. Author of ["Replacing Password-Only Authentication with Passkeys in the Enterprise"](https://fidoalliance.org/white-paper-replacing-password-only-authentication-with-passkeys-in-the-enterprise/) (2023) and ["FIDO Attestation: Enhancing Trust, Privacy, and Interoperability in Passwordless Authentication"](https://fidoalliance.org/fido-attestation-enhancing-trust-privacy-and-interoperability-in-passwordless-authentication/) (2024, with three co-editors).
 - [@w3c](https://github.com/w3c): the Web Authentication Working Group and the WebAuthn Adoption Community Group.
-- [@passkeydeveloper](https://github.com/passkeydeveloper): early content for passkeys.dev, written with industry peers to teach developers about passkeys. I brought the AWS view as a large relying party, with feedback on passkey UX and security.
+- [@passkeydeveloper](https://github.com/passkeydeveloper): early content for passkeys.dev, written with industry peers to teach developers about passkeys. I brought Amazon's and AWS's view as a large relying party, with feedback on passkey UX and security.
 - [@IDPros](https://github.com/IDPros): co-author, with Dean H. Saxe, of ["Multi-factor Authentication"](https://bok.idpro.org/article/id/92/) in the IDPro Body of Knowledge (2022).
 
 ## Most read
